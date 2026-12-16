@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+</head>
+<body>
+
+    <header>
+        <h1>Student Registration Portal</h1>
+        <p>Student Information and Registration Form</p>
+    </header>
+
+    <nav>
+        <a href="#table">Student Table</a> <br>
+        <a href="#form">Registration Form</a>
+    </nav>
+
+    <main>
+
+        <!-- Student Information Table -->
+        <section id="table">
+            <h2>Student Information</h2>
+
+            <table border="1" cellspacing="0">
+              
+
+                <thead>
+                    <tr>
+                        <th colspan="4">Student Details</th>
+                    </tr>
+                    <tr>
+                        <th>Student ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Program</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>101</td>
+                        <td>Yunish Shrestha</td>
+                        <td>yunish@gmail.com</td>
+                        <td>CSIT</td>
+                    </tr>
+
+                    
+                    <tr>
+                        <td>102</td>
+                        <td>Tangsang Wanem</td>
+                        <td>tangsang@gmail.com</td>
+                        <td>BE Computer</td>
+                    </tr>
+                    
+                    <tr>
+                        <td>103</td>
+                        <td>Sahara Shrestha</td>
+                        <td>sahara@gmail.com</td>
+                        <td>BSc Nursing</td>
+                    </tr>
+
+                    <tr>
+                        <td>104</td>
+                        <td>Prayash Poudel</td>
+                        <td>prayash@gmail.com</td>
+                        <td>BIM</td>
+                    </tr>
+
+                    <tr>
+                        <td>105</td>
+                        <td>Roshit Thapa</td>
+                        <td>roshit@gmail.com</td>
+                        <td>BCA</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="form">
+            <h2>Student Registration Form</h2>
+
+            <form>
+
+                <label>Full Name:</label>
+                <input type="text" name="fullname" required placeholder="Enter your name">
+                <br><br>
+
+                <label>Email:</label>
+                <input type="email" name="email" placeholder="Enter your email">
+                <br><br>
+
+                <label>Phone Number:</label>
+                <input type="tel" name="phone"  pattern="98|97[0-9]{8}" placeholder="Enter 10-digit number">
+                <br><br>
+
+                <label>Date of Birth:</label>
+                <input type="date" name="dob">
+                <br><br>
+
+                <label>Gender:</label>
+                <input type="radio" name="gender" value="Male"> Male
+                <input type="radio" name="gender" value="Female"> Female
+                <input type="radio" name="gender" value="Other"> Other
+                <br><br>
+
+                <label>Program:</label>
+                <select name="program">
+                    <option>Choose Program</option>
+                    <option>BSc CSIT</option>
+                    <option>BCA</option>
+                    <option>BIM</option>
+                    <option>BIT</option>
+                </select>
+                <br><br>
+
+                <label>Interests:</label>
+                <input type="checkbox" name="interest" value="Programming"> Programming
+                <input type="checkbox" name="interest" value="Sports"> Sports
+                <input type="checkbox" name="interest" value="Design"> Designing
+                <br><br>
+
+                <label>Address:</label>
+                <br>
+                <textarea name="address" rows="4" maxlength="150"></textarea>
+                <br><br>
+
+                <input type="submit" value="Register">
+                <input type="reset" value="Reset">
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Student Registration Portal | 2026</p>
+    </footer>
+
+</body>
+</html>
